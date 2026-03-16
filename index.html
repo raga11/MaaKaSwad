@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maa Ka Swad — Authentic Baniya & Haryanvi Home Cooking | Gurgaon</title>
+    <meta name="description"
+        content="Learn the art of traditional Baniya cooking from a mother's kitchen. Cooking classes, handmade achar & papad. Zero preservatives, hand-ground spices. The Palm Drive, Sector 66, Gurgaon.">
+    <meta name="keywords"
+        content="Baniya cooking, Haryanvi food, cooking classes Gurgaon, homemade pickle, achar, papad, mangodi, The Palm Drive, Sector 66">
+    <meta property="og:title" content="Maa Ka Swad — Authentic Baniya & Haryanvi Flavors">
+    <meta property="og:description"
+        content="Zero preservatives, hand-ground spices, and decades of traditional expertise. Cooking classes & artisanal pantry staples from The Palm Drive, Gurgaon.">
+    <meta property="og:type" content="website">
+    <link rel="icon"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍽️</text></svg>">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600&family=Noto+Serif+Devanagari:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <span class="logo-hindi">माँ का स्वाद</span>
+                <span class="logo-english">Maa Ka Swad</span>
+            </a>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#classes">Classes</a></li>
+                <li><a href="#pantry">Pantry</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <a href="https://wa.me/918447373238?text=Hello%20Maa%20Ka%20Swad!%20I%20would%20like%20to%20know%20more."
+                class="nav-cta" id="nav-whatsapp-btn" target="_blank" rel="noopener">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                    <path
+                        d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+                </svg>
+                WhatsApp
+            </a>
+            <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero" id="hero">
+        <div class="hero-bg">
+            <img src="images/hero-thali.png" alt="Traditional Baniya Thali with golden chilla, khichdi and kadhi"
+                loading="eager">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-badge">
+                <span>🌿</span> Zero Preservatives · Hand-Ground Spices · Made with Love
+            </div>
+            <h1 class="hero-title">
+                Learn the Art of<br>
+                <span class="title-accent">Traditional Baniya Cooking</span>
+            </h1>
+            <p class="hero-tagline">Authentic Baniya & Haryanvi Flavors from a Mother's Heart</p>
+            <div class="hero-actions">
+                <a href="#classes" class="btn btn-primary" id="hero-book-class-btn">
+                    <span>Book a Cooking Class</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M5 12h14M12 5l7 7-7 7" />
+                    </svg>
+                </a>
+                <a href="#pantry" class="btn btn-secondary" id="hero-order-btn">
+                    Order Homemade Achar & Papad
+                </a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-number">Since 2024</span>
+                    <span class="stat-label">Serving with Love</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <span class="stat-number">100%</span>
+                    <span class="stat-label">Natural Ingredients</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <span class="stat-number">Sec 66</span>
+                    <span class="stat-label">The Palm Drive</span>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll to explore</span>
+            <div class="scroll-arrow">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M12 5v14M5 12l7 7 7-7" />
+                </svg>
+            </div>
+        </div>
+    </header>
+
+    <!-- Cooking Classes Section -->
+    <section class="classes" id="classes">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">The Curriculum</span>
+                <h2 class="section-title">Cooking Classes</h2>
+                <p class="section-subtitle">Master the secrets of Haryanvi-Baniya cuisine in intimate, small-batch
+                    sessions</p>
+            </div>
+
+            <div class="classes-grid">
+                <!-- Card 1: Comfort Grains -->
+                <div class="class-card" id="class-comfort-grains">
+                    <div class="card-image">
+                        <img src="images/khichdi-closeup.png" alt="Steaming bajra khichdi with desi ghee"
+                            loading="lazy">
+                        <div class="card-badge">Signature</div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-icon">🌾</div>
+                        <h3>The Comfort Grains</h3>
+                        <p>Learn the soul-warming art of making <strong>Bajra Khichdi</strong> with a generous helping
+                            of <em>desi ghee</em>, and the nutritious secret of <strong>Traditional Raab</strong> —
+                            comfort food at its purest.</p>
+                        <div class="card-tags">
+                            <span class="tag">Bajra Khichdi</span>
+                            <span class="tag">Desi Ghee</span>
+                            <span class="tag">Raab</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2: Breakfast Classics -->
+                <div class="class-card" id="class-breakfast-classics">
+                    <div class="card-image">
+                        <img src="images/hero-thali.png" alt="Crispy moong dal chilla" loading="lazy">
+                        <div class="card-badge">Popular</div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-icon">🥞</div>
+                        <h3>The Breakfast Classics</h3>
+                        <p>Master the crispy, golden-brown <strong>Moong Dal Chilla</strong> and the traditional
+                            <strong>Baniya-style Dosa</strong> — quick, healthy breakfasts that have nourished
+                            generations.
+                        </p>
+                        <div class="card-tags">
+                            <span class="tag">Moong Dal Chilla</span>
+                            <span class="tag">Baniya Dosa</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3: Main Course -->
+                <div class="class-card" id="class-main-course">
+                    <div class="card-image">
+                        <img src="images/cooking-class.png" alt="Cooking class in progress" loading="lazy">
+                        <div class="card-badge">Advanced</div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-icon">🍲</div>
+                        <h3>Main Course Secrets</h3>
+                        <p>Unlock the cherished family recipes of <strong>Mangodi ki Sabzi</strong>, perfectly spiced
+                            <strong>Gatte</strong>, and the velvety <strong>Kadhi</strong> — the crown jewels of Baniya
+                            cuisine.
+                        </p>
+                        <div class="card-tags">
+                            <span class="tag">Mangodi ki Sabzi</span>
+                            <span class="tag">Gatte</span>
+                            <span class="tag">Kadhi</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="class-details">
+                <div class="details-card">
+                    <div class="details-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.5">
+                            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                            <circle cx="9" cy="7" r="4" />
+                            <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+                            <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                        </svg>
+                    </div>
+                    <h4>Small & Private Batches</h4>
+                    <p>Intimate sessions of 3-5 people for personalized attention and hands-on learning</p>
+                </div>
+                <div class="details-card">
+                    <div class="details-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.5">
+                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                            <circle cx="12" cy="10" r="3" />
+                        </svg>
+                    </div>
+                    <h4>The Palm Drive, Sector 66</h4>
+                    <p>Conducted in a beautiful home kitchen in the heart of Gurgaon's premium residential area</p>
+                </div>
+                <div class="details-card">
+                    <div class="details-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.5">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                        </svg>
+                    </div>
+                    <h4>All Skill Levels Welcome</h4>
+                    <p>Perfect for beginners, home cooks, or anyone wanting to rediscover their roots</p>
+                </div>
+            </div>
+
+            <div class="classes-cta">
+                <a href="https://wa.me/918447373238?text=Hi!%20I%20would%20like%20to%20book%20a%20cooking%20class%20at%20Maa%20Ka%20Swad."
+                    class="btn btn-primary btn-large" id="classes-book-btn" target="_blank" rel="noopener">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                        <path
+                            d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+                    </svg>
+                    Book Your Class on WhatsApp
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pantry Section -->
+    <section class="pantry" id="pantry">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">The Pantry</span>
+                <h2 class="section-title">Homemade Goodness</h2>
+                <p class="section-subtitle">Made in small batches using the same recipes I use for my grandchildren</p>
+            </div>
+
+            <div class="pantry-showcase">
+                <div class="pantry-image">
+                    <img src="images/pantry-products.png" alt="Handmade achar, papad and mangodi by Maa Ka Swad"
+                        loading="lazy">
+                </div>
+                <div class="pantry-products">
+                    <!-- Product 1 -->
+                    <div class="product-card" id="product-achar">
+                        <div class="product-icon">🫙</div>
+                        <div class="product-info">
+                            <h3>Handmade Achar</h3>
+                            <p>Seasonal Mango, tangy Lemon, and fiery traditional <em>Mirch ka Achar</em> — each jar
+                                bursting with sun-ripened flavors.</p>
+                            <div class="product-highlights">
+                                <span>🥭 Mango</span>
+                                <span>🍋 Lemon</span>
+                                <span>🌶️ Mirch</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 2 -->
+                    <div class="product-card" id="product-sundried">
+                        <div class="product-icon">☀️</div>
+                        <div class="product-info">
+                            <h3>Sun-Dried Delights</h3>
+                            <p>Authentic <strong>Moong Dal Mangodi</strong> and hand-rolled, crispy
+                                <strong>Papads</strong> — dried under the Haryanvi sun, just like they were meant to be.
+                            </p>
+                            <div class="product-highlights">
+                                <span>🟡 Mangodi</span>
+                                <span>🫓 Papad</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Quality Promise -->
+                    <div class="quality-promise" id="quality-promise">
+                        <div class="promise-quote">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor" opacity="0.2">
+                                <path
+                                    d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z" />
+                            </svg>
+                            <p>"Made in small batches using the same recipes I use for my grandchildren. Every jar
+                                carries the love of a mother's kitchen."</p>
+                        </div>
+                        <div class="promise-badges">
+                            <span class="badge">🌿 Zero Preservatives</span>
+                            <span class="badge">🤲 Hand-Ground Spices</span>
+                            <span class="badge">☀️ Sun-Dried</span>
+                            <span class="badge">🏺 Glass Jars</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="pantry-cta">
+                <a href="https://wa.me/918447373238?text=Hi!%20I%20would%20like%20to%20order%20from%20Maa%20Ka%20Swad%20pantry."
+                    class="btn btn-primary btn-large" id="pantry-order-btn" target="_blank" rel="noopener">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                        <path
+                            d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+                    </svg>
+                    Order on WhatsApp
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-layout">
+                <div class="about-image">
+                    <img src="images/maa-portrait.png" alt="The Maa behind Maa Ka Swad, grinding spices in her kitchen"
+                        loading="lazy">
+                    <div class="image-accent"></div>
+                </div>
+                <div class="about-content">
+                    <span class="section-label">The Story</span>
+                    <h2 class="section-title">Meet the <em>Maa</em><br>Behind the Swad</h2>
+                    <div class="about-bio">
+                        <p>Born and raised in a traditional Haryanvi household, she learned the art of Baniya cooking
+                            from her own mother — grinding spices on a stone <em>silbatta</em>, sun-drying
+                            <em>mangodis</em> on the terrace, and perfecting the art of the slow-cooked <em>kadhi</em>.
+                        </p>
+                        <p>After decades of feeding her family with these time-tested recipes, she now opens her kitchen
+                            at <strong>The Palm Drive</strong> to share these culinary treasures with a new generation —
+                            one that craves authenticity in a world of shortcuts.</p>
+                        <p>Today, she is a culinary mentor in Gurgaon, passing on the wisdom that cooking is not just
+                            about recipes — it's about <strong><em>pyaar</em></strong> (love) and
+                            <strong><em>shuddhta</em></strong> (purity).
+                        </p>
+                    </div>
+                    <div class="philosophy">
+                        <div class="philosophy-item">
+                            <span class="philosophy-icon">❤️</span>
+                            <div>
+                                <strong>Pyaar (Love)</strong>
+                                <p>Every dish is prepared with the same love and care as if cooking for her own
+                                    grandchildren.</p>
+                            </div>
+                        </div>
+                        <div class="philosophy-item">
+                            <span class="philosophy-icon">✨</span>
+                            <div>
+                                <strong>Shuddhta (Purity)</strong>
+                                <p>Only the finest, natural ingredients. No shortcuts, no preservatives, no compromise.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="contact-layout">
+                <div class="contact-info">
+                    <span class="section-label">Get in Touch</span>
+                    <h2 class="section-title">Come, Let's Cook Together</h2>
+                    <p class="contact-description">Whether you want to join a cooking class, order from our pantry, or
+                        simply have a chat about traditional recipes — we'd love to hear from you.</p>
+
+                    <div class="contact-details">
+                        <div class="contact-item" id="contact-location">
+                            <div class="contact-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="1.5">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                                    <circle cx="12" cy="10" r="3" />
+                                </svg>
+                            </div>
+                            <div>
+                                <strong>Location</strong>
+                                <p>The Palm Drive, Sector 66<br>Gurgaon, Haryana</p>
+                            </div>
+                        </div>
+                        <div class="contact-item" id="contact-phone">
+                            <div class="contact-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="1.5">
+                                    <path
+                                        d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                                </svg>
+                            </div>
+                            <div>
+                                <strong>Phone</strong>
+                                <p>+91 84473 73238</p>
+                            </div>
+                        </div>
+                        <div class="contact-item" id="contact-hours">
+                            <div class="contact-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="1.5">
+                                    <circle cx="12" cy="12" r="10" />
+                                    <polyline points="12 6 12 12 16 14" />
+                                </svg>
+                            </div>
+                            <div>
+                                <strong>Class Timings</strong>
+                                <p>By appointment only<br>WhatsApp to schedule</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-map">
+                    <div class="map-placeholder" id="contact-map">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3507.7!2d77.0!3d28.4!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjjCsDI0JzAwLjAiTiA3N8KwMDAnMDAuMCJF!5e0!3m2!1sen!2sin!4v1234567890"
+                            width="100%" height="100%" style="border:0; border-radius: 16px;" allowfullscreen=""
+                            loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+                            title="Maa Ka Swad Location - The Palm Drive, Sector 66, Gurgaon">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <span class="logo-hindi">माँ का स्वाद</span>
+                        <span class="logo-english">Maa Ka Swad</span>
+                    </div>
+                    <p class="footer-tagline">Authentic Baniya & Haryanvi Flavors<br>from a Mother's Heart</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#classes">Classes</a>
+                    <a href="#pantry">Pantry</a>
+                    <a href="#about">About</a>
+                    <a href="#contact">Contact</a>
+                </div>
+                <div class="footer-social">
+                    <a href="https://wa.me/918447373238" class="social-link" id="footer-whatsapp" target="_blank"
+                        rel="noopener" aria-label="WhatsApp">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+                        </svg>
+                    </a>
+                    <a href="https://instagram.com/maakaswad" class="social-link" id="footer-instagram" target="_blank"
+                        rel="noopener" aria-label="Instagram">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+                        </svg>
+                    </a>
+                    <a href="tel:+918447373238" class="social-link" id="footer-phone" aria-label="Call us">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path
+                                d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2024 Maa Ka Swad. Handmade with ❤️ in Gurgaon since 2024.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/918447373238?text=Hello%20Maa%20Ka%20Swad!%20I%20would%20like%20to%20know%20more."
+        class="whatsapp-float" id="whatsapp-float-btn" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor">
+            <path
+                d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+        </svg>
+        <span>WhatsApp Me</span>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
